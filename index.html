@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- CONTACTS -->
+      <aside class="sidebar">
+        <h2>Chats</h2>
+        <div class="contact active">Juan</div>
+        <div class="contact">Maria</div>
+        <div class="contact">Alex</div>
+      </aside>
+
+      <!-- CHAT AREA -->
+      <main class="chat">
+        <header class="chat-header">
+          <h3>Juan</h3>
+        </header>
+
+        <div class="messages" id="messages">
+          <div class="message received">Hey Lucky 👋</div>
+          <div class="message sent">Hello!</div>
+          <div class="message received">Working on projects?</div>
+        </div>
+
+        <div class="input-area">
+          <input type="text" id="input" placeholder="Type a message..." />
+          <button id="send">Send</button>
+        </div>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
